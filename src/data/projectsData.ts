@@ -207,19 +207,19 @@ export const FRONTEND_PROJECTS: LocalizedFrontendProject[] = [
     gallery: [
       {
         type: 'image',
-        src: '/projects/frontend/fremtid_web.png',
+        src: '/projects/frontend/fremtid_web/1.jpeg',
       },
       {
         type: 'image',
-        src: '/projects/frontend/fremtid_web/2.png',
+        src: '/projects/frontend/fremtid_web/2.jpeg',
       },
       {
         type: 'image',
-        src: '/projects/frontend/fremtid_web/3.png',
+        src: '/projects/frontend/fremtid_web/3.jpeg',
       },
       {
         type: 'image',
-        src: '/projects/frontend/fremtid_web/4.png',
+        src: '/projects/frontend/fremtid_web/4.jpeg',
       },
     ],
     category: 'frontend',
