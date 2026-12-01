@@ -294,7 +294,28 @@ export const FRONTEND_PROJECTS: LocalizedFrontendProject[] = [
     Figma:
       'https://www.figma.com/design/XNqFbiOZuNuuIp7xPNdLtc/Holidaze?node-id=0-1&t=w4cNDvcLeRQdYoPI-1',
     thumbnail: '/projects/frontend/holidaze.png',
-    gallery: [],
+    gallery: [
+      {
+        type: 'image',
+        src: '/projects/frontend/holidaze/1.png',
+      },
+      {
+        type: 'image',
+        src: '/projects/frontend/holidaze/2.png',
+      },
+      {
+        type: 'image',
+        src: '/projects/frontend/holidaze/3.png',
+      },
+      {
+        type: 'image',
+        src: '/projects/frontend/holidaze/4.png',
+      },
+      {
+        type: 'image',
+        src: '/projects/frontend/holidaze/5.png',
+      },
+    ],
     category: 'frontend',
   },
 
