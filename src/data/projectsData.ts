@@ -297,23 +297,23 @@ export const FRONTEND_PROJECTS: LocalizedFrontendProject[] = [
     gallery: [
       {
         type: 'image',
-        src: '/projects/frontend/holidaze/1.png',
+        src: '/projects/frontend/holidaze/1.jpeg',
       },
       {
         type: 'image',
-        src: '/projects/frontend/holidaze/2.png',
+        src: '/projects/frontend/holidaze/2.jpeg',
       },
       {
         type: 'image',
-        src: '/projects/frontend/holidaze/3.png',
+        src: '/projects/frontend/holidaze/3.jpeg',
       },
       {
         type: 'image',
-        src: '/projects/frontend/holidaze/4.png',
+        src: '/projects/frontend/holidaze/4.jpeg',
       },
       {
         type: 'image',
-        src: '/projects/frontend/holidaze/5.png',
+        src: '/projects/frontend/holidaze/5.jpeg',
       },
     ],
     category: 'frontend',
