@@ -10,11 +10,10 @@ export interface LocalizedArray {
   EN: string[];
 }
 
-export interface LocalizedFrontendProject
-  extends Omit<
-    FrontendProject,
-    'description' | 'problem' | 'uxProcess' | 'figmaDesign' | 'finalSolution'
-  > {
+export interface LocalizedFrontendProject extends Omit<
+  FrontendProject,
+  'description' | 'problem' | 'uxProcess' | 'figmaDesign' | 'finalSolution'
+> {
   description: LocalizedText;
   problem: LocalizedText;
   uxProcess: LocalizedArray;
@@ -22,19 +21,18 @@ export interface LocalizedFrontendProject
   finalSolution: LocalizedArray;
 }
 
-export interface LocalizedGraphicProject
-  extends Omit<
-    GraphicProject,
-    | 'projectType'
-    | 'description'
-    | 'challenge'
-    | 'research'
-    | 'designProcess'
-    | 'designDecisions'
-    | 'finalOutcome'
-    | 'typography'
-    | 'deliverables'
-  > {
+export interface LocalizedGraphicProject extends Omit<
+  GraphicProject,
+  | 'projectType'
+  | 'description'
+  | 'challenge'
+  | 'research'
+  | 'designProcess'
+  | 'designDecisions'
+  | 'finalOutcome'
+  | 'typography'
+  | 'deliverables'
+> {
   projectType: LocalizedText;
   description: LocalizedText;
   challenge: LocalizedText;
@@ -206,7 +204,24 @@ export const FRONTEND_PROJECTS: LocalizedFrontendProject[] = [
     live: 'https://fremtidweb.netlify.app/',
     Figma: '',
     thumbnail: '/projects/frontend/fremtid_web.png',
-    gallery: [],
+    gallery: [
+      {
+        type: 'image',
+        src: '/projects/frontend/fremtid_web.png',
+      },
+      {
+        type: 'image',
+        src: '/projects/frontend/fremtid_web/2.png',
+      },
+      {
+        type: 'image',
+        src: '/projects/frontend/fremtid_web/3.png',
+      },
+      {
+        type: 'image',
+        src: '/projects/frontend/fremtid_web/4.png',
+      },
+    ],
     category: 'frontend',
   },
   {
