@@ -10,11 +10,10 @@ export interface LocalizedArray {
   EN: string[];
 }
 
-export interface LocalizedFrontendProject
-  extends Omit<
-    FrontendProject,
-    'description' | 'problem' | 'uxProcess' | 'figmaDesign' | 'finalSolution'
-  > {
+export interface LocalizedFrontendProject extends Omit<
+  FrontendProject,
+  'description' | 'problem' | 'uxProcess' | 'figmaDesign' | 'finalSolution'
+> {
   description: LocalizedText;
   problem: LocalizedText;
   uxProcess: LocalizedArray;
@@ -22,19 +21,18 @@ export interface LocalizedFrontendProject
   finalSolution: LocalizedArray;
 }
 
-export interface LocalizedGraphicProject
-  extends Omit<
-    GraphicProject,
-    | 'projectType'
-    | 'description'
-    | 'challenge'
-    | 'research'
-    | 'designProcess'
-    | 'designDecisions'
-    | 'finalOutcome'
-    | 'typography'
-    | 'deliverables'
-  > {
+export interface LocalizedGraphicProject extends Omit<
+  GraphicProject,
+  | 'projectType'
+  | 'description'
+  | 'challenge'
+  | 'research'
+  | 'designProcess'
+  | 'designDecisions'
+  | 'finalOutcome'
+  | 'typography'
+  | 'deliverables'
+> {
   projectType: LocalizedText;
   description: LocalizedText;
   challenge: LocalizedText;
@@ -206,7 +204,24 @@ export const FRONTEND_PROJECTS: LocalizedFrontendProject[] = [
     live: 'https://fremtidweb.netlify.app/',
     Figma: '',
     thumbnail: '/projects/frontend/fremtid_web.png',
-    gallery: [],
+    gallery: [
+      {
+        type: 'image',
+        src: '/projects/frontend/fremtid_web/1.jpeg',
+      },
+      {
+        type: 'image',
+        src: '/projects/frontend/fremtid_web/2.jpeg',
+      },
+      {
+        type: 'image',
+        src: '/projects/frontend/fremtid_web/3.jpeg',
+      },
+      {
+        type: 'image',
+        src: '/projects/frontend/fremtid_web/4.jpeg',
+      },
+    ],
     category: 'frontend',
   },
   {
@@ -279,7 +294,28 @@ export const FRONTEND_PROJECTS: LocalizedFrontendProject[] = [
     Figma:
       'https://www.figma.com/design/XNqFbiOZuNuuIp7xPNdLtc/Holidaze?node-id=0-1&t=w4cNDvcLeRQdYoPI-1',
     thumbnail: '/projects/frontend/holidaze.png',
-    gallery: [],
+    gallery: [
+      {
+        type: 'image',
+        src: '/projects/frontend/holidaze/1.jpeg',
+      },
+      {
+        type: 'image',
+        src: '/projects/frontend/holidaze/2.jpeg',
+      },
+      {
+        type: 'image',
+        src: '/projects/frontend/holidaze/3.jpeg',
+      },
+      {
+        type: 'image',
+        src: '/projects/frontend/holidaze/4.jpeg',
+      },
+      {
+        type: 'image',
+        src: '/projects/frontend/holidaze/5.jpeg',
+      },
+    ],
     category: 'frontend',
   },
 

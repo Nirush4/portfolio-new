@@ -90,40 +90,44 @@ export const ProjectDetailsPage = ({
       <div className='flex items-center gap-3'>
         {!isBottom && (
           <span className='hidden sm:inline-block font-mono text-[11px] text-[rgb(237,242,81)] bg-[#0C121E] px-3 py-1.5 rounded-none border border-[#1E293B]'>
-            case-study / id-{project?.id}
+            {lang === 'NO' ? 'case-studie' : 'case-study'} / id-{project?.id}
           </span>
         )}
 
         <button
           onClick={() => handleCopyUrl(isBottom)}
           className='inline-flex items-center gap-2 px-4 py-2 bg-[#0C121E] hover:bg-[#1E293B] text-white border border-[#1E293B] hover:border-[rgb(237,242,81)] text-xs font-mono rounded-none transition-all cursor-pointer shadow-md'
-          title='Copy Project URL'
+          title={lang === 'NO' ? 'Kopier prosjekt-URL' : 'Copy Project URL'}
         >
           {isBottom ? (
             bottomCopied ? (
               <>
                 <span className='text-[rgb(237,242,81)] font-bold'>✓</span>
                 <span className='text-[rgb(237,242,81)] font-bold'>
-                  Link Copied!
+                  {lang === 'NO' ? 'Lenke kopiert!' : 'Link Copied!'}
                 </span>
               </>
             ) : (
               <>
                 <span>🔗</span>
-                <span className='font-bold'>Copy Link</span>
+                <span className='font-bold'>
+                  {lang === 'NO' ? 'Kopier lenke' : 'Copy Link'}
+                </span>
               </>
             )
           ) : copied ? (
             <>
               <span className='text-[rgb(237,242,81)] font-bold'>✓</span>
               <span className='text-[rgb(237,242,81)] font-bold'>
-                Link Copied!
+                {lang === 'NO' ? 'Lenke kopiert!' : 'Link Copied!'}
               </span>
             </>
           ) : (
             <>
               <span>🔗</span>
-              <span className='font-bold'>Copy Link</span>
+              <span className='font-bold'>
+                {lang === 'NO' ? 'Kopier lenke' : 'Copy Link'}
+              </span>
             </>
           )}
         </button>
@@ -249,6 +253,7 @@ export const ProjectDetailsPage = ({
               <ProjectGallery
                 gallery={codingData.gallery || []}
                 projectName={project.name}
+                lang={lang}
               />
 
               <div className='space-y-3 pt-2'>
@@ -402,6 +407,7 @@ export const ProjectDetailsPage = ({
               <ProjectGallery
                 gallery={(graphicData.gallery || []) as GalleryItem[]}
                 projectName={project.name}
+                lang={lang}
               />
 
               <div className='space-y-3 pt-2'>
