@@ -110,32 +110,32 @@ export const FRONTEND_PROJECTS: LocalizedFrontendProject[] = [
     github: 'https://github.com/Nirush4/TurNorge',
     live: 'https://tur-norge.no/',
     Figma: '',
-    thumbnail: '/projects/fullstack/turnorge/turnorge.png',
+    thumbnail: '/projects/fullstack/turnorge/turnorge.jpeg',
     gallery: [
       {
         type: 'image',
-        src: '/projects/fullstack/turnorge/famouse_destinations.png',
+        src: '/projects/fullstack/turnorge/famouse_destinations.jpeg',
       },
       {
         type: 'image',
-        src: '/projects/fullstack/turnorge/why_tur_norge.png',
+        src: '/projects/fullstack/turnorge/why_tur_norge.jpeg',
       },
 
       {
         type: 'image',
-        src: '/projects/fullstack/turnorge/trip_planner.png',
+        src: '/projects/fullstack/turnorge/trip_planner.jpeg',
       },
       {
         type: 'image',
-        src: '/projects/fullstack/turnorge/trip_planner.png',
+        src: '/projects/fullstack/turnorge/trip_planner.jpeg',
       },
       {
         type: 'image',
-        src: '/projects/fullstack/turnorge/safety_guide.png',
+        src: '/projects/fullstack/turnorge/safety_guide.jpeg',
       },
       {
         type: 'image',
-        src: '/projects/fullstack/turnorge/login.png',
+        src: '/projects/fullstack/turnorge/login.jpeg',
       },
     ],
     category: 'fullstack',
