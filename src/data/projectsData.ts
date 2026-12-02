@@ -386,7 +386,32 @@ export const FRONTEND_PROJECTS: LocalizedFrontendProject[] = [
     github: 'https://github.com/Nirush4/JavaScript-Frameworks',
     live: 'https://online-shopping-master.netlify.app/',
     thumbnail: '/projects/frontend/online-shopping.png',
-    gallery: [],
+    gallery: [
+      {
+        type: 'image',
+        src: '/projects/frontend/online-shopping/1.jpeg',
+      },
+      {
+        type: 'image',
+        src: '/projects/frontend/online-shopping/2.jpeg',
+      },
+      {
+        type: 'image',
+        src: '/projects/frontend/online-shopping/3.jpeg',
+      },
+      {
+        type: 'image',
+        src: '/projects/frontend/online-shopping/4.jpeg',
+      },
+      {
+        type: 'image',
+        src: '/projects/frontend/online-shopping/5.jpeg',
+      },
+      {
+        type: 'image',
+        src: '/projects/frontend/online-shopping/6.jpeg',
+      },
+    ],
     category: 'frontend',
   },
 
