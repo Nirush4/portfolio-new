@@ -110,32 +110,32 @@ export const FRONTEND_PROJECTS: LocalizedFrontendProject[] = [
     github: 'https://github.com/Nirush4/TurNorge',
     live: 'https://tur-norge.no/',
     Figma: '',
-    thumbnail: '/projects/fullstack/turnorge/turnorge.png',
+    thumbnail: '/projects/fullstack/turnorge/turnorge.jpeg',
     gallery: [
       {
         type: 'image',
-        src: '/projects/fullstack/turnorge/famouse_destinations.png',
+        src: '/projects/fullstack/turnorge/famouse_destinations.jpeg',
       },
       {
         type: 'image',
-        src: '/projects/fullstack/turnorge/why_tur_norge.png',
+        src: '/projects/fullstack/turnorge/why_tur_norge.jpeg',
       },
 
       {
         type: 'image',
-        src: '/projects/fullstack/turnorge/trip_planner.png',
+        src: '/projects/fullstack/turnorge/trip_planner.jpeg',
       },
       {
         type: 'image',
-        src: '/projects/fullstack/turnorge/trip_planner.png',
+        src: '/projects/fullstack/turnorge/trip_planner.jpeg',
       },
       {
         type: 'image',
-        src: '/projects/fullstack/turnorge/safety_guide.png',
+        src: '/projects/fullstack/turnorge/safety_guide.jpeg',
       },
       {
         type: 'image',
-        src: '/projects/fullstack/turnorge/login.png',
+        src: '/projects/fullstack/turnorge/login.jpeg',
       },
     ],
     category: 'fullstack',
@@ -386,7 +386,32 @@ export const FRONTEND_PROJECTS: LocalizedFrontendProject[] = [
     github: 'https://github.com/Nirush4/JavaScript-Frameworks',
     live: 'https://online-shopping-master.netlify.app/',
     thumbnail: '/projects/frontend/online-shopping.png',
-    gallery: [],
+    gallery: [
+      {
+        type: 'image',
+        src: '/projects/frontend/online-shopping/1.jpeg',
+      },
+      {
+        type: 'image',
+        src: '/projects/frontend/online-shopping/2.jpeg',
+      },
+      {
+        type: 'image',
+        src: '/projects/frontend/online-shopping/3.jpeg',
+      },
+      {
+        type: 'image',
+        src: '/projects/frontend/online-shopping/4.jpeg',
+      },
+      {
+        type: 'image',
+        src: '/projects/frontend/online-shopping/5.jpeg',
+      },
+      {
+        type: 'image',
+        src: '/projects/frontend/online-shopping/6.jpeg',
+      },
+    ],
     category: 'frontend',
   },
 
@@ -456,7 +481,24 @@ export const FRONTEND_PROJECTS: LocalizedFrontendProject[] = [
     github: 'https://github.com/Nirush4/Development-platforms-ca-nirush',
     live: 'https://news-hubnet.netlify.app/?q=&page=1',
     thumbnail: '/projects/fullstack/news-hub.png',
-    gallery: [],
+    gallery: [
+      {
+        type: 'image',
+        src: '/projects/fullstack/news-hub/1.jpeg',
+      },
+      {
+        type: 'image',
+        src: '/projects/fullstack/news-hub/2.jpeg',
+      },
+      {
+        type: 'image',
+        src: '/projects/fullstack/news-hub/3.jpeg',
+      },
+      {
+        type: 'image',
+        src: '/projects/fullstack/news-hub/4.jpeg',
+      },
+    ],
     category: 'fullstack',
   },
 
@@ -526,8 +568,33 @@ export const FRONTEND_PROJECTS: LocalizedFrontendProject[] = [
     live: 'https://auctionn-house.netlify.app/',
     Figma:
       'https://www.figma.com/design/24nEKpFa9DxvuXji5oADrA/Auction-House?node-id=0-1&t=V6CCv8hOE97gdcae-1',
-    thumbnail: '/projects/frontend/aution-house.png',
-    gallery: [],
+    thumbnail: '/projects/frontend/auction-house.png',
+    gallery: [
+      {
+        type: 'image',
+        src: '/projects/frontend/auction-house/1.jpeg',
+      },
+      {
+        type: 'image',
+        src: '/projects/frontend/auction-house/2.jpeg',
+      },
+      {
+        type: 'image',
+        src: '/projects/frontend/auction-house/3.jpeg',
+      },
+      {
+        type: 'image',
+        src: '/projects/frontend/auction-house/4.jpeg',
+      },
+      {
+        type: 'image',
+        src: '/projects/frontend/auction-house/5.jpeg',
+      },
+      {
+        type: 'image',
+        src: '/projects/frontend/auction-house/6.jpeg',
+      },
+    ],
     category: 'frontend',
   },
 
