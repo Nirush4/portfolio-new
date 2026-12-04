@@ -481,7 +481,24 @@ export const FRONTEND_PROJECTS: LocalizedFrontendProject[] = [
     github: 'https://github.com/Nirush4/Development-platforms-ca-nirush',
     live: 'https://news-hubnet.netlify.app/?q=&page=1',
     thumbnail: '/projects/fullstack/news-hub.png',
-    gallery: [],
+    gallery: [
+      {
+        type: 'image',
+        src: '/projects/fullstack/news-hub/1.jpeg',
+      },
+      {
+        type: 'image',
+        src: '/projects/fullstack/news-hub/2.jpeg',
+      },
+      {
+        type: 'image',
+        src: '/projects/fullstack/news-hub/3.jpeg',
+      },
+      {
+        type: 'image',
+        src: '/projects/fullstack/news-hub/4.jpeg',
+      },
+    ],
     category: 'fullstack',
   },
 
