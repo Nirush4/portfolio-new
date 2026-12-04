@@ -568,8 +568,33 @@ export const FRONTEND_PROJECTS: LocalizedFrontendProject[] = [
     live: 'https://auctionn-house.netlify.app/',
     Figma:
       'https://www.figma.com/design/24nEKpFa9DxvuXji5oADrA/Auction-House?node-id=0-1&t=V6CCv8hOE97gdcae-1',
-    thumbnail: '/projects/frontend/aution-house.png',
-    gallery: [],
+    thumbnail: '/projects/frontend/auction-house.png',
+    gallery: [
+      {
+        type: 'image',
+        src: '/projects/frontend/auction-house/1.jpeg',
+      },
+      {
+        type: 'image',
+        src: '/projects/frontend/auction-house/2.jpeg',
+      },
+      {
+        type: 'image',
+        src: '/projects/frontend/auction-house/3.jpeg',
+      },
+      {
+        type: 'image',
+        src: '/projects/frontend/auction-house/4.jpeg',
+      },
+      {
+        type: 'image',
+        src: '/projects/frontend/auction-house/5.jpeg',
+      },
+      {
+        type: 'image',
+        src: '/projects/frontend/auction-house/6.jpeg',
+      },
+    ],
     category: 'frontend',
   },
 

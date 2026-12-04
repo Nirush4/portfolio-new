@@ -19,7 +19,7 @@ export const ExperienceSection = ({
   const lineHeight = useTransform(
     scrollYProgress,
     [0.05, 0.95],
-    ['0%', '100%']
+    ['0%', '100%'],
   );
 
   const experiences = [
@@ -88,7 +88,7 @@ export const ExperienceSection = ({
             ],
       images: [
         '/projects/rainydays.jpg',
-        '/projects/aution-house.png',
+        '/projects/auction-house.png',
         '/projects/holidaze.png',
         '/projects/online-shopping.png',
       ],
