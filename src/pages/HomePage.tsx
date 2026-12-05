@@ -1,7 +1,7 @@
 import { useEffect, type JSX } from 'react';
 import { Hero } from '../components/Hero';
 import { ProjectsSection } from '../components/projects/ProjectsSection';
-import { SkillsSection } from '../components/SkillsSection';
+import { SkillsSection } from '../components/skills/SkillsSection';
 import { AboutSection } from '../components/AboutSection';
 
 import {
